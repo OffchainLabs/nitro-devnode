@@ -12,7 +12,10 @@ Before beginning, ensure the following is installed and running on your machine:
 
 ## Development account (used by default)
 
-In `--dev` mode, the script uses a pre-funded development account by default. This account is pre-funded with ETH in all networks and is used to deploy contracts, interact with the chain, and assume chain ownership.
+In `--dev` mode, the script uses a pre-funded development account by default. This account is pre-funded with ETH on the disposable local `--dev` chain started by `run-dev-node.sh`, and is used to deploy contracts, interact with the chain, and assume chain ownership.
+
+> [!WARNING]
+> The private key below is published in this repository, so it is publicly known and must never hold real funds. Use it only on a local Nitro `--dev` chain. Never send ETH, tokens or other assets to this address on Arbitrum One, Arbitrum Nova, Arbitrum Sepolia or any other public network.
 
 - Address: 0x3f1Eae7D46d88F08fc2F8ed27FCb2AB183EB2d0E
 - Private key: 0xb6b15c8cb491557369f3c7d2c287b053eb229daa9c22138887752191c9520659
